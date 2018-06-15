@@ -8,8 +8,9 @@ This page is for the compilation of problems encountered during development, as 
 
 **Fix:** It's more like a temporary solution than an actual fix (just to get things moving). In mysql, create a new user (or your current one if you want to) and give a password explicitly identified with mysql_native_password so Spring won't search for caching_sha2_password. Give all privileges to that user for your local MoneyBudget database.
 
+Replace the text in **BOLD** with your desired values: 
 > CREATE USER '**USERNAME**'@'localhost' IDENTIFIED WITH mysql_native_password BY '**PASSWORD**';
 
 > grant all privileges on **DATABASE NAME** to '**USERNAME**'@'localhost' 
 
-Don't forget to edit the database information (such as the username and password) in application.properties file accordingly. 
+Edit the database username and password in application.properties file accordingly. 
